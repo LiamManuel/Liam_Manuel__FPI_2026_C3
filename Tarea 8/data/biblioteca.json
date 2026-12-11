@@ -1,0 +1,1 @@
+{"version":1,"siguiente_id_libro":2,"siguiente_id_persona":3,"siguiente_id_prestamo":1,"libros":[{"id":1,"titulo":"Pluton","autor":"Liam","isbn":"35","ejemplares_totales":40}],"personas":[{"id":1,"tipo":"estudiante","identificador":"045612","nombre":"JOSE","activo":true},{"id":2,"tipo":"empleado","identificador":"430841","nombre":"DAVID","activo":true}],"prestamos":[]}
